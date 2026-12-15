@@ -5,3 +5,22 @@
 /* Final comparison against the reference: clean the left hero transition and match its headline width. */
 @media(min-width:1200px){.hero-image{left:41.63%;background-size:100% 100%}.hero{background:linear-gradient(132deg,transparent 0 7%,#07507b50 7% 9%,transparent 9% 100%),linear-gradient(110deg,#061b2f,#0b2b42)}.hero::after{background:linear-gradient(90deg,transparent 37%,#061b2f 41%,#061b2f00 48%)}.hero h1{transform:scaleX(1.22);transform-origin:left center;width:max-content;letter-spacing:-.04em}.header{gap:2.1rem}.header>a:first-child{margin-right:3.3rem}.header nav{padding-left:2.5rem}.hero-actions{margin-top:.8rem}.gallery-copy .button{min-width:12.8rem}.service .card-title{padding-left:.95rem}.service>img{object-fit:cover}}
 .logo{mask-image:linear-gradient(to right,transparent,#000 2%,#000 98%,transparent)}
+
+
+/* Carrossel mobile Ultra Net */
+@media(max-width:700px){
+.services-grid,.thumbs{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;min-width:0;max-width:100%;scroll-snap-type:x mandatory;scroll-padding-inline:3px;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#26b5e8 #09273b;gap:.7rem;padding:5px 3px 12px}
+.services-grid>.service{flex:0 0 clamp(145px,44%,220px);min-width:0;scroll-snap-align:start;scroll-snap-stop:normal}
+.thumbs>.thumb{flex:0 0 74%;min-width:0;scroll-snap-align:start;aspect-ratio:1;border-radius:.7rem}
+.thumbs>.thumb img{object-fit:contain;background:#071e30}
+.services-grid::-webkit-scrollbar,.thumbs::-webkit-scrollbar{height:5px}
+.services-grid::-webkit-scrollbar-thumb,.thumbs::-webkit-scrollbar-thumb{background:#26b5e8;border-radius:10px}
+.services-grid::-webkit-scrollbar-track,.thumbs::-webkit-scrollbar-track{background:#09273b;border-radius:10px}
+.services h2::after,.gallery-copy::after{content:none}
+.services-grid>.service:hover,.thumbs>.thumb:hover{transform:none}
+.services-grid>.service:focus-visible,.thumbs>.thumb:focus-visible{outline-offset:-3px}
+.gallery-copy::after{content:'← Deslize para ver os banners →';display:block;text-align:center;color:#91d9f3;font-size:.78rem;margin:.2rem 0 .4rem}
+.services h2{margin-bottom:.35rem}
+.services h2 + .services-grid{margin-top:.35rem}
+.services::after{content:'← Deslize para ver todos os serviços →';display:block;text-align:center;color:#91d9f3;font-size:.78rem;margin-top:.3rem}
+}
